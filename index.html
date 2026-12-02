@@ -6,6 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>%VITE_APP_NAME%</title>
     <meta name="description" content="Every tropical cyclone on record, worldwide since 1842: paths, strengths and dates on a map." />
+    <!-- The preview shown when the site is shared (LinkedIn, Facebook, X, Slack, iMessage). The image is 1200 × 630. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="%VITE_APP_NAME%" />
+    <meta property="og:title" content="%VITE_APP_NAME%: every tropical cyclone on record" />
+    <meta property="og:description" content="Every tropical cyclone on record, worldwide since 1842: paths, strengths, wind fields and sea temperatures on a map. Look up any storm, or see every storm that passed near a place." />
+    <meta property="og:url" content="https://stormtrails.com/" />
+    <meta property="og:image" content="https://stormtrails.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Storm Trails: the tracks of every hurricane, typhoon and cyclone since 1980 on a world map" />
+    <meta name="twitter:card" content="summary_large_image" />
     <script>
       // Start the storm index and the tracks the first view needs downloading now, alongside the app's code, rather
       // than one after the other once it has run (src/data/storms.ts fetches the same files and picks these up).
